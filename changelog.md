@@ -1,5 +1,10 @@
 #CHANGELOG#
 
+Ver 8.1.4 [2026-12-11]:
+-------------------------------
+  - Require TinyMCE ^8.11 (7.x blocked by security advisories)
+
+
 Ver 8.1.2 [2026-07-20]:
 -------------------------------
   - Tagging and releasing branch `main` with version `8.1.2`.
